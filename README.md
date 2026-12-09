@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<h4 align="center"> dni: NOBODY.
+</h1>
+<p align="center"> TERFS, PROSHIPPERS, HATERS, and OTHERSUCH UNWELCOME PEOPLE Are welcome here. this is NOT a safe space and i am seeking a BATTLE TO THE DEATH with REAL LIFE REAL WEAPONS.
+</p>
+  
+| | |
+| ----------- | ----------- |
+| 💥💥💥💥💥💥💥💥💥💥 | ![](https://i.postimg.cc/zGpc5HQQ/Screenshot-2025-09-19-161725.png) |
+| | |

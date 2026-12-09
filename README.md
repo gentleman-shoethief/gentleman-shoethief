@@ -25,6 +25,4 @@ Here are some ideas to get you started:
 | <p align="center"> 💥💥💥💥💥💥💥💥💥💥 </p> <p> interesting profile, oooooh youre so interested</p> | <img src="https://i.postimg.cc/zGpc5HQQ/Screenshot-2025-09-19-161725.png"> |
 | | |
 
-<img src="https://i.postimg.cc/brj3kpmm/dave.gif"/>
-<img src="https://i.postimg.cc/T1XCgft0/jon.gif"/>
-<img src="https://i.postimg.cc/zvrYvmWQ/horse-detective.gif"/>
+<img src="https://i.postimg.cc/brj3kpmm/dave.gif"/> <img src="https://i.postimg.cc/T1XCgft0/jon.gif"/> <img src="https://i.postimg.cc/zvrYvmWQ/horse-detective.gif"/>
